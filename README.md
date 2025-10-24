@@ -31,3 +31,34 @@ Concepts Used
 * Conditional statements (if, else)
 
 * Modulus operator (%)
+
+
+
+Task 2: Sum of Integers from 1 to 50 Using a Loop
+
+
+Description
+
+This Python program calculates the sum of all integers from 1 to 50 using a for loop.
+It adds each number in the range to a variable and displays the total sum at the end.
+
+How It Works
+
+1. A variable named total is initialized to 0.
+
+2. A for loop runs through all numbers from 1 to 50.
+
+3. Each number (i) is added to total.
+
+4. After the loop completes, the final sum is printed.
+
+
+Concepts Used
+
+* for loop
+
+* range() function
+
+* Variable initialization and updating
+
+* Formatted string output (f-string)
